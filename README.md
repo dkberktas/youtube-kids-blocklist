@@ -12,6 +12,7 @@
 - [BriannaPlayz](https://www.youtube.com/channel/UCAtWPQw_rUROGGjEPSFboIA)
 - [Bubbabop](https://www.youtube.com/channel/UCVV6RYml2jQjQqIicaNoX4w)
 - [Caleb Kids Show](https://www.youtube.com/channel/UC1CVU1pV2rqs8zSIy_OPPHA)
+- [Cali Sade](https://www.youtube.com/channel/UCb3SYwQJky0OMaVk_EKN2zQ)
 - [Caravas](https://www.youtube.com/channel/UC4UDgtqBSQZ4yk7H_sEiFWA)
 - [Cartoonito Magyarország](https://www.youtube.com/channel/UCHMDN2fefBt7rPO8PKWDjNw)
 - [CKN](https://www.youtube.com/channel/UCfaZw8XH_zmAVkBst_MPD6w)
